@@ -1,0 +1,8 @@
+{
+  "scaling_mode": "LS1",
+  "lsfg_version": "3.0",
+  "capture_api": "DXGI",
+  "wgc_fallback": true,
+  "vrr_sync": true,
+  "lsfg_vk_layer": true
+}
